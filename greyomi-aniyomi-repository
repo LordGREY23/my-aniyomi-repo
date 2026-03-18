@@ -1,0 +1,34 @@
+[
+  {
+    "name": "AnimePahe",
+    "pkg": "eu.kanade.tachiyomi.extension.en.animepahe",
+    "apk": "https://github.com/Kohi-den/extensions/releases/latest/download/animepahe.apk",
+    "lang": "en",
+    "version": "1.0.0",
+    "code": 7
+  },
+  {
+    "name": "Gogoanime",
+    "pkg": "eu.kanade.tachiyomi.extension.en.gogoanime",
+    "apk": "https://github.com/Kohi-den/extensions/releases/latest/download/gogoanime.apk",
+    "lang": "en",
+    "version": "1.0.0",
+    "code": 6
+  },
+  {
+    "name": "Zoro (Aniwatch)",
+    "pkg": "eu.kanade.tachiyomi.extension.en.zoro",
+    "apk": "https://github.com/Kohi-den/extensions/releases/latest/download/zoro.apk",
+    "lang": "en",
+    "version": "1.0.0",
+    "code": 5
+  },
+  {
+    "name": "9Anime",
+    "pkg": "eu.kanade.tachiyomi.extension.en.nineanime",
+    "apk": "https://github.com/Kohi-den/extensions/releases/latest/download/nineanime.apk",
+    "lang": "en",
+    "version": "1.0.0",
+    "code": 4
+  }
+]
